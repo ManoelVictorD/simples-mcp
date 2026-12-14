@@ -44,10 +44,15 @@ function mostrar(itens, vazio) {
     card.appendChild(el("p", r.resumo));
     const fonte = el("p", null, "fonte");
     fonte.appendChild(document.createTextNode("Fonte: " + r.fonte_nome + " · " + r.fonte_data + " · base " + r.versao + " · "));
-    const a = el("a", "abrir fonte");
-    a.href = r.fonte_url;
-    a.rel = "noopener noreferrer";
-    fonte.appendChild(a);
+    // Só https vira link (defesa no cliente: a demo lê o JSON direto).
+    if (typeof r.fonte_url === "string" && /^https:\/\//.test(r.fonte_url)) {
+      const a = el("a", "abrir fonte");
+      a.href = r.fonte_url;
+      a.rel = "noopener noreferrer";
+      fonte.appendChild(a);
+    } else {
+      fonte.appendChild(document.createTextNode("fonte sem link https"));
+    }
     card.appendChild(fonte);
     box.appendChild(card);
   }

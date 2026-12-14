@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -20,7 +20,6 @@ classifiers = [
 dependencies = [
   "mcp==2.3.0",
   "pydantic==2.14.4",
-  "httpx==0.28.1",
 ]
 
 [project.optional-dependencies]
@@ -40,6 +39,13 @@ simples-mcp = "simples_mcp.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+# Base versionada DENTRO do pacote (auditoria 14/12/2026): wheel/sdist
+# instalado encontra snapshot.json via importlib.resources, sem depender
+# do layout do checkout. A cópia em data/ na raiz é a fonte de edição;
+# as duas precisam andar juntas (teste de igualdade em tests/).
+[tool.setuptools.package-data]
+simples_mcp = ["data/*.json", "data/*.md"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

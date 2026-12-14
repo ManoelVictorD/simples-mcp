@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
+from importlib import resources
 from datetime import date
 from pathlib import Path
 
@@ -170,7 +171,25 @@ CHECKLISTS: dict[str, dict] = {
 
 
 def _data_dir() -> Path:
+    """Pasta da base: primeiro a cópia dentro do pacote (wheel instalado),
+    depois o layout do checkout (data/ na raiz) como fallback."""
+    pacote = Path(__file__).resolve().parent / "data"
+    if (pacote / "snapshot.json").is_file():
+        return pacote
     return Path(__file__).resolve().parent.parent.parent / "data"
+
+
+def _ler_json(nome: str, data_dir: Path | None) -> dict:
+    if data_dir is not None:
+        with open(data_dir / nome, encoding="utf-8") as f:
+            return json.load(f)
+    # importlib.resources: funciona em wheel/sdist instalado, fora do repo.
+    try:
+        texto = resources.files("simples_mcp").joinpath("data", nome).read_text(encoding="utf-8")
+        return json.loads(texto)
+    except (FileNotFoundError, ModuleNotFoundError, TypeError):
+        with open(_data_dir() / nome, encoding="utf-8") as f:
+            return json.load(f)
 
 
 def _norm(texto: str) -> str:
@@ -227,10 +246,8 @@ def validar_snapshot(dados: dict) -> list[str]:
 class SnapshotStore:
     def __init__(self, data_dir: Path | None = None) -> None:
         self.data_dir = data_dir or _data_dir()
-        with open(self.data_dir / "snapshot.json", encoding="utf-8") as f:
-            self.dados: dict = json.load(f)
-        with open(self.data_dir / "snapshot.meta.json", encoding="utf-8") as f:
-            self.meta: dict = json.load(f)
+        self.dados: dict = _ler_json("snapshot.json", data_dir)
+        self.meta: dict = _ler_json("snapshot.meta.json", data_dir)
         problemas = validar_snapshot(self.dados)
         if problemas:
             raise ValueError("base inválida: " + "; ".join(problemas))

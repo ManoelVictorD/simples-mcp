@@ -113,3 +113,9 @@ python scripts/check_console.py  # console 0 mensagens (A39)
 ## Licença
 
 MIT — ver [LICENSE](LICENSE).
+
+
+Matriz de camadas de testes (baseline A65): [docs/MATRIZ-TESTES.md](docs/MATRIZ-TESTES.md).
+
+
+Canário de detecção (baseline A49): https://canarytokens.com/feedback/about/hu3hl6a924j32qz5exfmtyxue/index.html — URL única deste repositório; se acessada, dispara alerta ao mantenedor. Nunca acessar para testar.

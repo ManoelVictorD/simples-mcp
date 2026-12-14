@@ -11,7 +11,7 @@ import json
 from datetime import date
 
 from .rate_limit import LIMITER, RateLimitError
-from .sanitize import sanitize_text, wrap_dados
+from .sanitize import sanitize_obj, sanitize_text, wrap_dados
 from .snapshot import SnapshotStore, acerto_caixa, cortar_resposta, das_mei, prazos, resumir_registro
 from .validation import AcertoArgs, BuscaArgs, ChecklistArgs, DasMeiArgs, PrazosArgs
 
@@ -34,7 +34,9 @@ def _erro(tool: str, mensagem: str) -> str:
 
 
 def _ok(tool: str, payload: dict) -> str:
-    texto = json.dumps({"tool": tool, **payload}, ensure_ascii=False, indent=2)
+    texto = json.dumps(
+        {"tool": tool, **sanitize_obj(payload)}, ensure_ascii=False, indent=2
+    )
     return wrap_dados(cortar_resposta(texto))
 
 

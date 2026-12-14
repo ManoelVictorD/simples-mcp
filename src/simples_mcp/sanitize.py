@@ -53,6 +53,20 @@ def sanitize_text(text: str) -> str:
     return "\n".join(lines)
 
 
+def sanitize_obj(valor):
+    """Sanitiza recursivamente toda string de dict/list/tuple (defesa em
+    profundidade, auditoria 14/12/2026): nenhum texto devolvido pela tool
+    — nota de checklist, fonte, diff, a_verificar — escapa da neutralização
+    por não passar pelo resumir_registro. Chaves e não-strings intactos."""
+    if isinstance(valor, str):
+        return sanitize_text(valor)
+    if isinstance(valor, dict):
+        return {chave: sanitize_obj(item) for chave, item in valor.items()}
+    if isinstance(valor, (list, tuple)):
+        return [sanitize_obj(item) for item in valor]
+    return valor
+
+
 def wrap_dados(payload: str) -> str:
     """Envolve a resposta com o marcador de dados (M4)."""
     return f"{CABECALHO_DADOS}\n{payload}"
