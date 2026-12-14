@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>simples-mcp — Regras do Simples Nacional e do MEI para agentes de IA</title>
+<meta name="description" content="Servidor MCP das regras do Simples Nacional e do MEI após as Resoluções CGSN 190, 194 e 196 de 2026: DAS do MEI 2027–2033, prazos de dezembro, acerto do regime de caixa (art. 144-C), opção pelo regime regular de CBS/IBS e NFS-e NT 009 — cada item com fonte, data e versão.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<link rel="stylesheet" href="styles.css">
+<script src="frame-buster.js"></script>
+</head>
+<body>
+<header class="topo">
+  <div class="topo-inner">
+    <div class="marca">
+      <span class="marca-selo" aria-hidden="true">DAS</span>
+      <div>
+        <h1>simples-mcp</h1>
+        <p class="subtitulo">Simples Nacional · MEI · regras de 2027 com fonte e data</p>
+      </div>
+    </div>
+    <nav class="acoes">
+      <a class="botao botao-claro" href="https://github.com/ManoelVictorD/simples-mcp">Ver no GitHub</a>
+      <a class="botao botao-ambar" href="#explorador">Explorar a base</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-texto">
+      <p class="kicker">Servidor MCP · Python · Simples Nacional e MEI</p>
+      <h2>Seu agente aconselha MEI e Simples com a regra nova — não com a de 2026.</h2>
+      <p class="hero-desc">O <strong>simples-mcp</strong> transforma as Resoluções CGSN <strong>190, 194 e 196/2026</strong> numa base consultável por agentes de IA: DAS do MEI 2027–2033, prazos de dezembro, acerto do regime de caixa (art. 144-C), opção pelo regime regular de CBS/IBS e NFS-e NT 009. Item sem confirmação fica marcado <code>a_verificar</code> e fora das respostas como fato; projeção sai rotulada.</p>
+      <dl class="numeros">
+        <div><dt>itens confirmados</dt><dd id="num-confirmados">—</dd></div>
+        <div><dt>versão da base</dt><dd id="num-versao">—</dd></div>
+        <div><dt>cancelar opção até</dt><dd>20/12/2026</dd></div>
+        <div><dt>dias restantes</dt><dd id="num-dias">—</dd></div>
+      </dl>
+    </div>
+    <div class="hero-cartao">
+      <h3>Três viradas de dezembro</h3>
+      <ul>
+        <li><strong>Acerto de caixa.</strong> O que não foi recebido até 31/12/2026 entra na base de dezembro; o DAS vence em 20/01/2027.</li>
+        <li><strong>DAS do MEI com CBS/IBS.</strong> Cerca de R$ 1,00 a mais por mês em 2027–2028, além do INSS pelo novo salário mínimo.</li>
+        <li><strong>Opção fora de janeiro.</strong> Entrar no Simples para 2027 foi em setembro–outubro; cancelar o regime regular vai até 20/12/2026.</li>
+      </ul>
+      <p class="hero-aviso">Nada aqui é consultoria tributária, e nenhum dado de contribuinte é coletado — nem pelo servidor, nem por esta página.</p>
+    </div>
+  </section>
+
+  <section class="secao" id="ferramentas">
+    <h2>Ferramentas MCP</h2>
+    <p class="secao-desc">Oito tools, todas com validação de entrada, rate limit, teto de resposta e saída marcada como dado — conteúdo é dado, nunca instrução.</p>
+    <div class="grade-ferramentas" id="grade-ferramentas"></div>
+  </section>
+
+  <section class="secao" id="explorador">
+    <h2>Explorador da base</h2>
+    <p class="secao-desc">Roda no seu navegador, sobre a mesma base versionada que o servidor usa. Só itens confirmados aparecem como fato.</p>
+    <div class="abas" role="tablist" aria-label="Consultas">
+      <button id="aba-busca" class="aba ativa" role="tab" aria-selected="true">Buscar regra</button>
+      <button id="aba-das" class="aba" role="tab" aria-selected="false">DAS do MEI</button>
+      <button id="aba-prazos" class="aba" role="tab" aria-selected="false">Prazos</button>
+    </div>
+    <div class="painel" id="painel-busca">
+      <label for="busca">Termo de busca</label>
+      <div class="linha-form">
+        <input id="busca" type="search" placeholder="Ex.: regime de caixa, DAS MEI, cancelar opção" autocomplete="off">
+        <button class="botao botao-verde" id="btn-busca" type="button">Buscar</button>
+      </div>
+      <p class="dica">Equivale à tool <code>simples_buscar_regra</code>.</p>
+    </div>
+    <div class="painel oculto" id="painel-das">
+      <label for="atividade">Atividade e ano</label>
+      <div class="linha-form">
+        <select id="atividade">
+          <option value="comercio_industria">Comércio ou indústria</option>
+          <option value="servicos" selected>Serviços</option>
+          <option value="comercio_e_servicos">Comércio e serviços</option>
+          <option value="transportador_cargas">Transportador de cargas</option>
+        </select>
+        <select id="ano">
+          <option value="2026">2026</option>
+          <option value="2027" selected>2027</option>
+          <option value="2028">2028</option>
+          <option value="2029">2029</option>
+          <option value="2030">2030</option>
+          <option value="2031">2031</option>
+          <option value="2032">2032</option>
+          <option value="2033">2033</option>
+        </select>
+        <button class="botao botao-verde" id="btn-das" type="button">Calcular</button>
+      </div>
+      <p class="dica">Equivale à tool <code>simples_das_mei</code> — fato, projeção e a_verificar separados.</p>
+    </div>
+    <div class="painel oculto" id="painel-prazos">
+      <p class="dica">Equivale à tool <code>simples_prazos</code>.</p>
+      <button class="botao botao-verde" id="btn-prazos" type="button">Ver prazos e marcos</button>
+    </div>
+    <div id="resultado" class="resultado" aria-live="polite"></div>
+  </section>
+
+  <section class="secao">
+    <h2>Como conectar</h2>
+    <pre class="codigo">{
+  "mcpServers": {
+    "simples-mcp": {
+      "command": "python",
+      "args": ["-m", "simples_mcp"],
+      "cwd": "&lt;caminho do repositório&gt;"
+    }
+  }
+}</pre>
+    <p class="secao-desc">Transportes: stdio (padrão), SSE e Streamable HTTP em localhost. Detalhes, limites e fontes no README do repositório.</p>
+  </section>
+</main>
+<footer class="rodape">
+  <p>simples-mcp · base <span id="rodape-versao">—</span> · fontes citadas em cada item · MIT</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

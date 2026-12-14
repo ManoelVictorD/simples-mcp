@@ -1,0 +1,176 @@
+{
+  "versao": "2026.12.14",
+  "total_registros": 34,
+  "por_categoria": {
+    "contexto": 2,
+    "das_mei": 7,
+    "limite_mei": 2,
+    "nfse": 5,
+    "opcao_regime": 4,
+    "prazo": 8,
+    "regime_caixa": 5,
+    "tabelas": 1
+  },
+  "confirmadas": 30,
+  "a_verificar": 4,
+  "fontes": [
+    {
+      "nome": "Receita Federal (gov.br) — CGSN atualiza regras do Simples",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo",
+      "data": "2026-08-12"
+    },
+    {
+      "nome": "Siscontábil — IBS/CBS fora do DAS não entram na receita bruta",
+      "url": "https://siscontabil.com.br/blog/simples-nacional-ibs-e-cbs-pagos-fora-do-das-nao-entram-na-receita-bruta",
+      "data": "2026-08-12"
+    },
+    {
+      "nome": "Simtax — Resolução CGSN 194/2026: novos prazos para 2027",
+      "url": "https://simtax.com.br/simples-nacional-2027-novos-prazos/",
+      "data": "2026-09-28"
+    },
+    {
+      "nome": "E-Auditoria — DAS MEI em lote, valores de 2026 e LC 238/2026",
+      "url": "https://www.e-auditoria.com.br/blog/gerar-pgdas-mei-guia-completo-para-contadores/",
+      "data": "2026-11-15"
+    },
+    {
+      "nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
+      "data": "2026-11-24"
+    },
+    {
+      "nome": "Brasiarte — reforma tributária no artesanato (conferido em 25/11/2026)",
+      "url": "https://brasiarte.com.br/reforma-tributaria-artesanato",
+      "data": "2026-11-25"
+    },
+    {
+      "nome": "Conta Comigo ES — MEI deve se preparar para 2027",
+      "url": "https://www.contacomigoes.com.br/noticias-ler.php?id=15304&p=5&regiao=brasil",
+      "data": "2026-11-30"
+    },
+    {
+      "nome": "Adec Contabilidade — fim do regime de caixa",
+      "url": "https://www.adeccontabilidade.com.br/noticias/tecnicas/2026/12/01/fim-do-regime-de-caixa-no-simples-nacional-exige-atencao-dos-contadores.html",
+      "data": "2026-12-01"
+    },
+    {
+      "nome": "PBA Contabilidade — regime de caixa: o que falta receber em 31/12/2026",
+      "url": "https://pbacontabilidade.com.br/regime-de-caixa-no-simples-nacional/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Orion Contábil — CBS e IBS dentro ou fora do DAS em 2027",
+      "url": "https://orioncontabil.com/blog/simples-nacional-reforma-dentro-ou-por-fora-do-das-2027",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "TOTVS — NFS-e nacional NT 009 v1.02",
+      "url": "https://www.totvs.com/blog/fiscal-clientes/nfs-e-nacional-nt-009-v-1-02-atualiza-leiaute-e-regras-de-emissao/",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "NFE.io — NT-009 da NFS-e nacional (atualização 05/12/2026)",
+      "url": "https://nfe.io/docs/legislacao/nt-009-nfse-nacional/",
+      "data": "2026-12-05"
+    },
+    {
+      "nome": "Radar da Reforma Tributária — NFS-e nacional NT 009 em produção",
+      "url": "https://radardareformatributaria.com/nfse-nacional-rejeicoes-ibs-cbs-nt009-dezembro-2026/",
+      "data": "2026-12-09"
+    },
+    {
+      "nome": "Allmaster — vendas não recebidas no PGDAS-D de dezembro",
+      "url": "https://www.allmaster.com.br/noticias/tecnicas/2026/12/10/simples-vendas-faturadas-e-nao-recebidas-entram-no-pgdas-d-de-dezembro.html",
+      "data": "2026-12-10"
+    },
+    {
+      "nome": "SB Advocacia — salário mínimo 2027 e INPC de novembro",
+      "url": "https://www.sbadvocacia.com.br/salario-minimo-2027-deve-ficar-em-r-1-743-impactos-nas-empresas/",
+      "data": "2026-12-11"
+    },
+    {
+      "nome": "Empreenda MS — DAS do MEI 2027 com salário mínimo projetado",
+      "url": "https://empreendams.com/das-do-mei-2027-sobe-para-r-87/",
+      "data": "2026-12-13"
+    }
+  ],
+  "hashes": {
+    "cgsn-190-efeitos-2027": "0d123aed467e50e57fc112ba105c9b9771bf8b6d930f1dcaa01a8306994a5285",
+    "cgsn-196-publicacao": "2752fa772070d89d4027db3fdc0695a43712890a36898dd6b5d5c95109f7b145",
+    "regime-caixa-fim": "d49422d18522d869be76d8f1db09ec537dba4abf9fe71b23e3198564fb15b8ff",
+    "acerto-144c-regra": "037124ac081cb6befc3660608cf441703b03f08409de35249380be9af53c6e0d",
+    "acerto-sem-dupla-inclusao": "7cc5074d6be47757da70b64d84ab286a89499d180968ac32c6843b589bd4c919",
+    "acerto-devolucao-ajuste": "d909cb66570bab997f4e785696093a341bd3811a3e918777686ad7ef2ab50a4a",
+    "prazo-das-dezembro-2027-01-20": "d3af615e294e87c34ed87e525bf118adb2a7562d2f27a1d25d50e53ee7ecfa5a",
+    "prazo-cancelamento-opcao-2026-12-20": "67077cf2f091c9e9dff21bbc2d094b5b60c82f1705f72dad486ce1e09c0bad95",
+    "prazo-fechamento-2026-12-31": "18871421c2c89aeb808f8cf1028978e5f548da6a319ee5a19c7398a1880a868e",
+    "prazo-vigencia-2027-01-01": "89b0ba105edf43d3f180b6b18cc380b5a8f29ad39679b520567244bc586e4157",
+    "prazo-das-mei-janeiro-2027-02-20": "e8be2e9db32076ef35b26b0cb15f50c06d5e8ee67ecffc2cc3142eeb87a933cf",
+    "prazo-opcao-marco-2027": "e29129f7b680fe7d422452f4e975b7573d0574387ebd70d533484fc13c31111b",
+    "prazo-defis-2027-03-31": "d2158054a27d3ee1072a1f2d177355ae75440f1838942c496b142cfee99513c6",
+    "prazo-dasn-simei-2027-05-31": "1d0bbe4e7c23edf88e6d7e37e6c8c0b02f2f034328c6df9d6e98e79d410d3534",
+    "opcao-simples-2027-encerrada": "e2dcfc7b2f926642a9263adc7ce463bed1c6201d3ab78ab8332b182ddf5b9103",
+    "opcao-regime-regular-semestre": "bee4bac1b29ad3709d76c7cd76b067238d441bf6a0946034d5417faf8fefdc24",
+    "receita-bruta-exclusoes": "6dfd78f908a8364c649c3ab701fe34709a340a820236abdba3f8d2d6fdad25d3",
+    "credito-compra-simples": "8eac40048a27e3d3bc7f77aa896d211f3261e180d882ef72e23233e94da41a37",
+    "das-mei-estrutura": "125fce90a59b9303715e1d9f0ee5b028d88cec905384b8000fe9d03371555b06",
+    "das-mei-2026-valores": "b2216791f5a515089d840962066658d499100e78d9510c46ce3b0f54e864c6b8",
+    "das-mei-2027-cbs-ibs": "1595cf47365a5acf68340f98284d4b90832c9a2c0380a3c21d35960565c45690",
+    "das-mei-sem-destaque-nota": "d60cef3c5570deac5075a89b8575df57923fa4d8d8023e53aa527dc26fe7f941",
+    "inpc-novembro-2026": "751902de0b363a70111bd38902952932f77b0b95161edf44a62b2a5dbfe61bf8",
+    "limite-mei-2027-2028": "ac70fee460910ddc69a54c275dd390f7c3a3746d84b2c9eb4fac1b3d787d05d9",
+    "mei-dois-empregados": "6ebfb0c8cffe4f24ad187f5d252f18c99e894368f70c64adaa6b7f4800e5fee6",
+    "tabelas-anexos-partilha-anos": "20ffbca43402cdd581a28fde4468aee7c0362d2210efae852687084c7952345d",
+    "nfse-nt009-leiaute-102": "370549056d10a1766780f30f71eeddba04397ff4ed8f609817df0bac6dadde03",
+    "nfse-sem-ibs-cbs-dezembro": "f5373627bf8e86016cbd5f6d9724f30a2fa4c8bd360320cba3f5229102f58906",
+    "nfse-campos-simples": "2e1713161927be411ccaa24280bdd515b98212b0033db574f94f2390f464c251",
+    "nfse-adequacao-2027": "8939408cffceb409933a85caf7ac9d9103e9b0538ed716e4f9bafb57177ec1a5",
+    "av-salario-minimo-decreto": "9803417b41edbe7e3eb9658767bef542dfb41ffc288954653077514d1ecc4890",
+    "av-parcelas-mei-2029-2033": "b0924f0f5ecb4158f1964d10182e6bfd8bc4f9e4d00944ec3c5d8d29e8ff82ec",
+    "av-nfse-virada-endpoints": "bf040dad487e99639e715a75837130ab04deac2be976343fb85ff335a66a696e",
+    "av-parcelamento-acerto": "fe3f7c20a622476e6932253d9dd0430dc24c585c8081ad9a7d3d3b7379da2c90"
+  },
+  "diff": {
+    "anterior": null,
+    "adicionados": [
+      "cgsn-190-efeitos-2027",
+      "cgsn-196-publicacao",
+      "regime-caixa-fim",
+      "acerto-144c-regra",
+      "acerto-sem-dupla-inclusao",
+      "acerto-devolucao-ajuste",
+      "prazo-das-dezembro-2027-01-20",
+      "prazo-cancelamento-opcao-2026-12-20",
+      "prazo-fechamento-2026-12-31",
+      "prazo-vigencia-2027-01-01",
+      "prazo-das-mei-janeiro-2027-02-20",
+      "prazo-opcao-marco-2027",
+      "prazo-defis-2027-03-31",
+      "prazo-dasn-simei-2027-05-31",
+      "opcao-simples-2027-encerrada",
+      "opcao-regime-regular-semestre",
+      "receita-bruta-exclusoes",
+      "credito-compra-simples",
+      "das-mei-estrutura",
+      "das-mei-2026-valores",
+      "das-mei-2027-cbs-ibs",
+      "das-mei-sem-destaque-nota",
+      "inpc-novembro-2026",
+      "limite-mei-2027-2028",
+      "mei-dois-empregados",
+      "tabelas-anexos-partilha-anos",
+      "nfse-nt009-leiaute-102",
+      "nfse-sem-ibs-cbs-dezembro",
+      "nfse-campos-simples",
+      "nfse-adequacao-2027",
+      "av-salario-minimo-decreto",
+      "av-parcelas-mei-2029-2033",
+      "av-nfse-virada-endpoints",
+      "av-parcelamento-acerto"
+    ],
+    "alterados": [],
+    "removidos": [],
+    "notas": "Versão inicial da base (14/12/2026), a partir das Resoluções CGSN 190/194/196 de 2026 e fontes datadas."
+  }
+}
