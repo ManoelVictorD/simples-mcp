@@ -12,8 +12,14 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
-from importlib import resources
 from datetime import date
+
+# Falso positivo provado: requires-python >=3.12 (pyproject) e
+# .python-version 3.12.16 — importlib.resources é stdlib desde o 3.7;
+# o backport importlib_resources só serviria a Python <3.7, fora do
+# suporte declarado, e seria dependência nova sem função.
+# nosemgrep: python.lang.compatibility.python37.python37-compatibility-importlib2
+from importlib import resources
 from pathlib import Path
 
 from .sanitize import sanitize_text

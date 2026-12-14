@@ -34,9 +34,7 @@ def _erro(tool: str, mensagem: str) -> str:
 
 
 def _ok(tool: str, payload: dict) -> str:
-    texto = json.dumps(
-        {"tool": tool, **sanitize_obj(payload)}, ensure_ascii=False, indent=2
-    )
+    texto = json.dumps({"tool": tool, **sanitize_obj(payload)}, ensure_ascii=False, indent=2)
     return wrap_dados(cortar_resposta(texto))
 
 

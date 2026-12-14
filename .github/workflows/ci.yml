@@ -164,6 +164,9 @@ jobs:
       - name: Semgrep — varredura SAST (ERROR bloqueia) + SARIF
         run: semgrep scan --config auto --severity ERROR --error --sarif --output semgrep.sarif --exclude requirements-dev.txt
       - name: Enviar SARIF ao code scanning
+        # always(): sem isto, quando o Semgrep bloqueia (--error) o SARIF
+        # nunca sobe e o achado fica invisível no code scanning (14/12).
+        if: always()
         uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           sarif_file: semgrep.sarif

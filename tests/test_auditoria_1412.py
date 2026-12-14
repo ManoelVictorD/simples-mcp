@@ -22,9 +22,7 @@ def test_base_dentro_do_pacote_via_resources():
     dados = json.loads(texto)
     assert dados["formato"] == "simples-mcp-base/1"
     assert dados["registros"]
-    meta = json.loads(
-        resources.files("simples_mcp").joinpath("data", "snapshot.meta.json").read_text(encoding="utf-8")
-    )
+    meta = json.loads(resources.files("simples_mcp").joinpath("data", "snapshot.meta.json").read_text(encoding="utf-8"))
     assert meta
 
 
