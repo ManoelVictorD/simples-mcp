@@ -53,3 +53,10 @@ main{max-width:1080px;margin:0 auto;padding:28px 24px 48px}
 .item .fonte a{color:var(--verde)}
 .codigo{background:var(--verde-escuro);color:#d1fae5;border-radius:14px;padding:18px;overflow:auto}
 .rodape{border-top:1px solid var(--borda);color:var(--muted);text-align:center;padding:20px}
+
+/* Personalidade onda 2 (16/12/2026): recibo fiscal — quebra o esqueleto gêmeo dos MCPs. */
+
+body{background:#f7f5ef} h1,h2{font-family:ui-monospace,Menlo,Consolas,monospace}
+.hero-cartao{background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(0,0,0,.06) 27px 28px);border-radius:4px}
+.cartao-ferramenta,.numeros>*{border-radius:4px;border-bottom:2px dashed #9a8f7a}
+.botao{border-radius:4px} .marca-selo{border-radius:4px;outline:2px dashed currentColor;outline-offset:2px}
