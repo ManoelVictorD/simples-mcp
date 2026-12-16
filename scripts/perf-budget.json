@@ -1,0 +1,9 @@
+{
+  "paths": [
+    "docs/index.html",
+    "docs/app.js",
+    "docs/styles.css"
+  ],
+  "maxBytes": 20400,
+  "nota": "medido na elevação onda 2 (16/12/2026) + margem ~20%"
+}

@@ -25,6 +25,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "pytest==9.2.0",
+  "pytest-cov==7.0.0",
   "pytest-asyncio==1.5.0",
   "ruff==0.17.7",
   "bandit==1.9.4",
@@ -66,3 +67,12 @@ skips = ["B101"]
 [tool.mypy]
 python_version = "3.12"
 strict = false
+
+# Elevação onda 2 (16/12/2026): coverage medido 77% (server/__main__ via
+# subprocesso E2E não contam) — fail_under bloqueante logo abaixo.
+[tool.coverage.run]
+source = ["src/simples_mcp"]
+
+[tool.coverage.report]
+fail_under = 75
+show_missing = true

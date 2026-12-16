@@ -22,3 +22,7 @@ Thumbs.db
 
 .hypothesis/
 .ruff_cache/
+
+# Checks de UI (elevação onda 2)
+node_modules/
+coverage/
