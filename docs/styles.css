@@ -60,3 +60,10 @@ body{background:#f7f5ef} h1,h2{font-family:ui-monospace,Menlo,Consolas,monospace
 .hero-cartao{background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(0,0,0,.06) 27px 28px);border-radius:4px}
 .cartao-ferramenta,.numeros>*{border-radius:4px;border-bottom:2px dashed #9a8f7a}
 .botao{border-radius:4px} .marca-selo{border-radius:4px;outline:2px dashed currentColor;outline-offset:2px}
+
+/* Estados da UI (A95): carregando/vazio/erro na identidade da base fiscal. */
+.estado-carregando{color:var(--verde-escuro);font-weight:700}
+.estado-carregando::after{content:"";display:block;height:12px;margin-top:8px;border-radius:6px;background:linear-gradient(90deg,#dcfce7 25%,#fef3c7 50%,#dcfce7 75%);background-size:200% 100%;animation:brilho-simples 1.4s ease-in-out infinite}
+@keyframes brilho-simples{from{background-position:120% 0}to{background-position:-80% 0}}
+@media (prefers-reduced-motion: reduce){.estado-carregando::after{animation:none}}
+.estado-erro{border:1px solid var(--ambar);border-radius:10px;padding:14px;background:#fffbeb}

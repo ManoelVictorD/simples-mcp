@@ -301,3 +301,26 @@ jobs:
           persist-credentials: false
       - name: Verificar lockfile
         uses: github/gh-actions-lock@5fa07d19c267d19e29f4341f10fdf7f516375038 # verify/v0.5.1
+
+  qa-visual:
+    name: QA visual (3 viewports, axe, console-zero, estados)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24.24.0
+          cache: npm
+      - run: npm ci
+      - name: Confirmar Chrome pré-instalado no runner
+        run: |
+          command -v google-chrome || command -v chromium || command -v chromium-browser || { echo "Chrome/Chromium não encontrado no runner"; exit 1; }
+      - name: QA visual desktop 1440 / tablet 768 / mobile 390
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: npm run test:qa-visual

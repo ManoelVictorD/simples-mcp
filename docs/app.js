@@ -118,6 +118,7 @@ function ativarAba(nome) {
 }
 async function iniciar() {
   const grade = document.getElementById("grade-ferramentas");
+  grade.replaceChildren();
   for (const [nome, desc] of FERRAMENTAS) {
     const card = el("div", null, "cartao-tool");
     card.appendChild(el("code", nome));
@@ -131,8 +132,24 @@ async function iniciar() {
   document.getElementById("busca").addEventListener("input", buscar);
   document.getElementById("btn-das").addEventListener("click", das);
   document.getElementById("btn-prazos").addEventListener("click", prazos);
-  const resp = await fetch("data/snapshot.json");
-  base = await resp.json();
+  try {
+    const resp = await fetch("data/snapshot.json");
+    if (!resp.ok) throw new Error("snapshot indisponível");
+    base = await resp.json();
+  } catch {
+    const box = document.getElementById("resultado");
+    box.replaceChildren();
+    const erro = el("div", null, "estado-erro");
+    erro.setAttribute("data-estado", "erro");
+    erro.setAttribute("role", "alert");
+    erro.appendChild(el("p", "Erro: não foi possível carregar a base do Simples Nacional. Nenhuma regra é afirmada sem a base — tente de novo."));
+    const botao = el("button", "Tentar carregar de novo", "botao botao-verde");
+    botao.type = "button";
+    botao.addEventListener("click", () => { erro.remove(); iniciar(); });
+    erro.appendChild(botao);
+    box.appendChild(erro);
+    return;
+  }
   document.getElementById("num-confirmados").textContent = String(confirmados().length);
   document.getElementById("num-versao").textContent = base.versao;
   document.getElementById("rodape-versao").textContent = base.versao;

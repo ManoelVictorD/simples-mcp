@@ -1,0 +1,39 @@
+{
+  "dir": "docs",
+  "base": "/",
+  "toolsDir": ".",
+  "entry": "index.html",
+  "keyText": "Explorador",
+  "estados": {
+    "carregando": {
+      "delay": "**/data/snapshot.json"
+    },
+    "vazio": {
+      "steps": [
+        {
+          "fill": "#busca",
+          "value": "termo-inexistente-xyz"
+        }
+      ],
+      "assertText": "Nada confirmado para esse termo"
+    },
+    "erro": {
+      "abort": "**/data/snapshot.json",
+      "assertText": "Erro: não foi possível carregar a base do Simples Nacional",
+      "recoverySteps": [
+        {
+          "clickText": "Tentar carregar de novo"
+        },
+        {
+          "waitMs": 900
+        }
+      ],
+      "assertAfterText": "regime de caixa"
+    }
+  },
+  "baseline": "tests/visual/baseline-1440.png",
+  "maxDiffRatio": 0.045,
+  "axeMaxGraves": 0,
+  "overflowMaxPx": 1,
+  "settleMs": 700
+}
