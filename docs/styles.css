@@ -67,3 +67,8 @@ body{background:#f7f5ef} h1,h2{font-family:ui-monospace,Menlo,Consolas,monospace
 @keyframes brilho-simples{from{background-position:120% 0}to{background-position:-80% 0}}
 @media (prefers-reduced-motion: reduce){.estado-carregando::after{animation:none}}
 .estado-erro{border:1px solid var(--ambar);border-radius:10px;padding:14px;background:#fffbeb}
+/* data-elevacao-a11y (ESP-16) */
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:0;padding:.6rem 1rem;background:#111827;color:#fff;z-index:9999}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

@@ -54,7 +54,7 @@ Correção A65 complementar (15/12/2026): Visual/regressão também rebaixada(s)
 
 Correção A65 complementar (15/12/2026): Backup/restore também rebaixada(s) para GAP nomeado (dono Pôti, prazo 2026-12-21).
 
-| _secao | evidência | 
+| _secao | evidência |
 ## Elevação onda 2 — 16/12/2026
 
 Coverage pytest-cov fail_under=75 (medido 77%; server/__main__ rodam em subprocesso E2E e não contam — registrado). Frescor: `gerado_em` da base com validade de 90 dias + workflow agendado. innerHTML: ausente na demo (gate novo). Monolito: maior arquivo 454 linhas — sem lacuna. GAPs restantes: visual pixel a pixel, Pentest, i18n. Não declarado impecável.
