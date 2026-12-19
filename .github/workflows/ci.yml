@@ -131,6 +131,10 @@ jobs:
 
   codeql:
     name: CodeQL (SAST, security-extended)
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript, python]
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -145,7 +149,7 @@ jobs:
       - name: Inicializar CodeQL
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
-          languages: python
+          languages: ${{ matrix.language }}
           queries: security-extended
       - name: Setup Python 3.12.16
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
@@ -159,7 +163,7 @@ jobs:
       - name: Analisar
         uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
-          category: "/language:python"
+          category: "/language:${{ matrix.language }}"
 
   semgrep:
     name: Semgrep (SAST)

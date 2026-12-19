@@ -61,3 +61,17 @@ Nenhum arquivo de código, UI ou dado foi alterado nesta passada.
 | AUD-07 Full-stack | PASSA | Fluxos exercitados pela suíte completa verde (96 passed) após a remoção do cache. |
 | AUD-08 Arsenal/referências | PASSA | Higiene de repositório aplicada: cache gerado nunca versionado (`.ruff_cache/`, `__pycache__/`, `.pytest_cache/`, `.mypy_cache/`, `.hypothesis/` no `.gitignore`). |
 | AUD-09 Cético independente | PASSA | Re-conferência por `git status`: exatamente 30 deleções `.ruff_cache/` + 10 deleções `.hypothesis/`, `.gitignore` e os dois docs de auditoria; nenhum arquivo inesperado. |
+
+## Auditoria 2026-12-19: CodeQL por linguagem e workflows ativos
+
+Classes novas da auditoria recorrente fechadas nesta passada:
+`wf-codeql-linguagens` e `gh-workflows-ativos`. O job CodeQL do CI virou
+matriz com todas as linguagens de código presentes no repo (`javascript-typescript`, `python`),
+`queries: security-extended` e `category: "/language:${{ matrix.language }}"`
+por linguagem; nenhum workflow desativado na API; `scripts/format-check.mjs` e `scripts/lint-real.mjs` sem race de sistema de arquivos (Dirent + descritor `O_NOFOLLOW`/`fstatSync`, sem `statSync` por caminho), verdes localmente. Nenhuma action nova: pins por SHA e
+`actions.lock` inalterados.
+
+| Auditor | Veredito | Evidência |
+|---|---|---|
+| AUD-06 back-end/API/segurança | PASSA | Matriz CodeQL cobre `javascript-typescript`, `python` com security-extended e category por linguagem; nenhum workflow desativado na API. |
+| AUD-09 cético | PASSA | Linguagens presentes conferidas pela árvore do repo contra a matriz declarada, sem linguagem fora da análise. |
