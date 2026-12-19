@@ -77,3 +77,11 @@ referência aprovada e não foi usada.
 | alchaincyf/huashu-motion | N/A neste repo — filme de lançamento é frente de vídeo, não código do projeto | escopo do repo |
 | getzep/graphiti + HKUDS/LightRAG | não adotar memória/RAG: base versionada determinística com fonte/data | testes de proveniência |
 | AminForou/mcp-gsc | N/A — superfície inexistente: sem propriedade Search Console verificada | inventário do repo |
+
+## Diferenciação AUD-01 em 2026-12-19
+
+Vizinho do par semelhante: `jornada-mcp` (semelhança de assinatura de
+layout 1,000 antes e 0,275 depois, limiar 0,80). A
+diferenciação é de composição, não de paleta: a primeira tela virou um guia de recolhimento com canhoto destacável em trilho lateral (campos do mês em linhas pontilhadas e as três viradas de dezembro no canhoto, com perfuração visual), a leitura principal em coluna única à esquerda e as ferramentas como índice numerado em linhas, no lugar da faixa de indicadores e da grade de cartões.
+Semelhança máxima contra o conjunto das 119 Pages depois da mudança:
+0,275 (o próprio par).

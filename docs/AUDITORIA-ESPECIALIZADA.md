@@ -75,3 +75,23 @@ por linguagem; nenhum workflow desativado na API; `scripts/format-check.mjs` e `
 |---|---|---|
 | AUD-06 back-end/API/segurança | PASSA | Matriz CodeQL cobre `javascript-typescript`, `python` com security-extended e category por linguagem; nenhum workflow desativado na API. |
 | AUD-09 cético | PASSA | Linguagens presentes conferidas pela árvore do repo contra a matriz declarada, sem linguagem fora da análise. |
+
+## Auditoria especializada 2026-12-19: AUD-01 design e personalidade
+
+A captura ao vivo das Pages e a assinatura de layout apontaram par
+semelhante com `jornada-mcp`: semelhança 1,000, acima do limiar de
+0,80. Esqueleto repetido com troca de paleta e texto reprova no AUD-01,
+então a composição da primeira tela foi diferenciada a partir da
+metáfora do domínio: a primeira tela virou um guia de recolhimento com canhoto destacável em trilho lateral (campos do mês em linhas pontilhadas e as três viradas de dezembro no canhoto, com perfuração visual), a leitura principal em coluna única à esquerda e as ferramentas como índice numerado em linhas, no lugar da faixa de indicadores e da grade de cartões. Conteúdo, funcionalidade e
+identidade foram preservados e refinados.
+
+Re-verificação com a mesma extração de assinatura (`geo.assinatura`) e o
+mesmo cálculo de semelhança: 1,000 antes e 0,275 depois
+contra `jornada-mcp`, e semelhança máxima de 0,275 (o próprio par) contra o
+conjunto das 119 Pages, sem par novo a partir de 0,80. Evidência:
+screenshots de 1440, 768 e 390 olhados com rubrica de composição,
+hierarquia, sobreposição, corte e overflow; axe sem violação critical ou serious nos 3 tamanhos (resta 1 heading-order moderate preexistente), console zero e overflow zero em 1440, 768 e 390; suíte Python completa com 96 testes verdes e QA visual do repo (3 tamanhos, axe, console zero e estados) verde, com a baseline visual atualizada após revisão dos screenshots.
+
+| Auditor | Veredito | Evidência |
+|---|---|---|
+| AUD-01 Design/personalidade | PASSA | Composição própria do domínio, semelhança com o par de 1,000 para 0,275 e máxima de 0,275 (o próprio par) no conjunto, screenshots olhados nos 3 tamanhos. |

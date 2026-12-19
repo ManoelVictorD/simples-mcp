@@ -35,14 +35,14 @@ function mostrar(itens, vazio) {
   const box = document.getElementById("resultado");
   box.replaceChildren();
   if (!itens.length) {
-    box.appendChild(el("p", vazio, "dica"));
+    box.appendChild(el("p", vazio, "nota-guia"));
     return;
   }
   for (const r of itens) {
-    const card = el("article", null, "item");
+    const card = el("article", null, "lancamento-guia");
     card.appendChild(el("h4", r.titulo));
     card.appendChild(el("p", r.resumo));
-    const fonte = el("p", null, "fonte");
+    const fonte = el("p", null, "lancamento-fonte");
     fonte.appendChild(document.createTextNode("Fonte: " + r.fonte_nome + " · " + r.fonte_data + " · base " + r.versao + " · "));
     // Só https vira link (defesa no cliente: a demo lê o JSON direto).
     if (typeof r.fonte_url === "string" && /^https:\/\//.test(r.fonte_url)) {
@@ -60,7 +60,7 @@ function mostrar(itens, vazio) {
 function mostrarTexto(titulo, linhas) {
   const box = document.getElementById("resultado");
   box.replaceChildren();
-  const card = el("article", null, "item");
+  const card = el("article", null, "lancamento-guia");
   card.appendChild(el("h4", titulo));
   for (const linha of linhas) card.appendChild(el("p", linha));
   box.appendChild(card);
@@ -120,7 +120,7 @@ async function iniciar() {
   const grade = document.getElementById("grade-ferramentas");
   grade.replaceChildren();
   for (const [nome, desc] of FERRAMENTAS) {
-    const card = el("div", null, "cartao-tool");
+    const card = el("li", null, "linha-indice");
     card.appendChild(el("code", nome));
     card.appendChild(el("p", desc));
     grade.appendChild(card);
