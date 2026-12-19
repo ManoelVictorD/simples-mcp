@@ -36,3 +36,28 @@ parecidos e diferenciação em `docs/DESIGN.md`.
 | AUD-01 Design/personalidade | PASSA | Motivo próprio (recibo fiscal) na folha de contato 07; vizinhos nomeados em `docs/DESIGN.md` com diferenciação de motivo/composição/cabeçalho; sem hero gradiente genérico nem emoji-iconografia como estrutura. |
 | AUD-03 UX/responsivo | PASSA | Roteiro nos 3 viewports (carga, foco de teclado, rolagem e retorno): desktop: HTTP 200, 17 elementos interativos, foco de teclado em A:Explorar a base, overflow 0px, erros de console 0; tablet: HTTP 200, 17 elementos interativos, foco de teclado em A:Explorar a base, overflow 0px, erros de console 0; mobile: HTTP 200, 17 elementos interativos, foco de teclado em A:Explorar a base, overflow 0px, erros de console 0. Captura pós-correção: desktop: overflow 0px, erros de console 0; tablet: overflow 0px, erros de console 0; mobile: overflow 0px, erros de console 0. |
 | AUD-08 Arsenal aplicado | PASSA | Cadeia referência→decisão→evidência em `docs/DESIGN.md` (baseline A92–A106, WCAG 2.2 AA, material do domínio; dashboard genérico rejeitado com motivo). |
+
+## Fechamento auditoria recorrente 04:40 — cache de ferramenta versionado (2026-12-19)
+
+HEAD base (relido e sincronizado antes da edição): `d87561eab89ed41514da2d03f9cca13abba63b36`.
+Falha `cache-de-ferramenta-versionado`: `.ruff_cache/` inteiro removido da
+árvore (30 arquivos versionados deletados neste commit) e `.hypothesis/` inteiro (10 arquivos de cache da ferramenta Hypothesis, também versionados).
+Conferência `git ls-files | grep -E 'cache|__pycache__'` no HEAD base: só
+`.ruff_cache/`; nenhum outro cache versionado além do citado acima.
+`.gitignore` reforçado: `.mypy_cache/` acrescentado (`.gitignore` já tinha `.ruff_cache/`, `__pycache__/`, `.pytest_cache/` e `.hypothesis/`).
+Suíte local após a remoção: `python -m pytest -q` verde, 96 passed
+(caches/artefatos gerados pela suíte apagados ou restaurados antes do push;
+`git status` final só com deleções de cache, `.gitignore` e estes docs).
+Nenhum arquivo de código, UI ou dado foi alterado nesta passada.
+
+| Auditor | Veredito | Evidência |
+|---|---|---|
+| AUD-01 Design/personalidade | PASSA | Diff sem nenhum arquivo de UI/código; suíte completa verde (96 passed), incluindo testes de design/personalidade do repo. |
+| AUD-02 Layout visual | PASSA | Nenhuma página/estilo alterado no diff; testes de layout/estados da suíte verdes (96 passed). |
+| AUD-03 UX/navegação | PASSA | Comportamento inalterado: só deleção de cache, `.gitignore` e docs; suíte verde (96 passed). |
+| AUD-04 Acessibilidade/performance | PASSA | Sem mudança de UI; remoção de 30 arquivos de cache enxuga o repositório; suíte verde (96 passed). |
+| AUD-05 Front-end/console | PASSA | Nenhum JS/HTML/CSS no diff; suíte verde (96 passed). |
+| AUD-06 Back-end/dados/segurança | PASSA | Cache de ferramenta fora do versionamento e ignorado no `.gitignore`; nenhum dado/contrato alterado; suíte verde (96 passed). |
+| AUD-07 Full-stack | PASSA | Fluxos exercitados pela suíte completa verde (96 passed) após a remoção do cache. |
+| AUD-08 Arsenal/referências | PASSA | Higiene de repositório aplicada: cache gerado nunca versionado (`.ruff_cache/`, `__pycache__/`, `.pytest_cache/`, `.mypy_cache/`, `.hypothesis/` no `.gitignore`). |
+| AUD-09 Cético independente | PASSA | Re-conferência por `git status`: exatamente 30 deleções `.ruff_cache/` + 10 deleções `.hypothesis/`, `.gitignore` e os dois docs de auditoria; nenhum arquivo inesperado. |

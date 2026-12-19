@@ -26,3 +26,6 @@ Thumbs.db
 # Checks de UI (elevação onda 2)
 node_modules/
 coverage/
+
+# Caches de ferramenta (nunca versionar)
+.mypy_cache/
