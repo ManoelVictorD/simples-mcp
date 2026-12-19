@@ -11,9 +11,9 @@
 // Ferramentas reais e fixadas no lockfile: playwright-core, axe-core, pngjs.
 import { execSync } from "node:child_process";
 import { createServer } from "node:http";
-import { closeSync, existsSync, fstatSync, mkdirSync, openSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { closeSync, constants, existsSync, fstatSync, mkdirSync, openSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { dirname, extname, join, normalize } from "node:path";
+import { dirname, extname, join, normalize, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 
@@ -32,7 +32,18 @@ const VIEWPORTS = [
   { nome: "mobile", width: 390, height: 844 },
 ];
 
-if (!existsSync(join(dir, entry))) {
+
+// Leitura sem race (alertas CodeQL 3 e 4, 19/12/2026): abre uma vez com
+// O_NOFOLLOW, confere o tipo no descritor com fstatSync e le do descritor.
+function lerArquivoFd(arquivo) {
+  let fd;
+  try {
+    fd = openSync(arquivo, constants.O_RDONLY | constants.O_NOFOLLOW);
+    return fstatSync(fd).isFile() ? readFileSync(fd) : null;
+  } catch { return null; }
+  finally { if (fd !== undefined) closeSync(fd); }
+}
+if (lerArquivoFd(join(dir, entry)) === null) {
   console.error(`ERRO: ${dir}/${entry} não existe (rode o build antes).`);
   process.exit(2);
 }
@@ -49,20 +60,11 @@ const servidor = createServer((req, res) => {
     return;
   }
   const arquivo = normalize(join(dir, caminho));
-  let dados = null;
-  if (arquivo.startsWith(dir)) {
-    let fd;
-    try {
-      fd = openSync(arquivo, "r");
-      if (fstatSync(fd).isFile()) dados = readFileSync(fd);
-    } catch { dados = null; } finally {
-      if (fd !== undefined) closeSync(fd);
-    }
-  }
+  const dados = arquivo.startsWith(resolve(dir) + sep) ? lerArquivoFd(arquivo) : null;
   if (dados === null) {
     if (extname(caminho) && extname(caminho) !== ".html") { res.writeHead(404); res.end(); return; }
     res.writeHead(200, { "content-type": "text/html" });
-    res.end(readFileSync(join(dir, entry)));
+    res.end(lerArquivoFd(join(dir, entry)) ?? "");
     return;
   }
   res.writeHead(200, { "content-type": tipos[extname(arquivo)] ?? "application/octet-stream" });
@@ -161,7 +163,7 @@ function comparaBaseline(shot) {
     console.log(`visual-regression: baseline atualizada ${baselinePath} (${shot.length} bytes)`);
     return;
   }
-  const expected = PNG.sync.read(readFileSync(baselinePath));
+  const expected = PNG.sync.read(lerArquivoFd(baselinePath));
   const actual = PNG.sync.read(shot);
   if (expected.width !== actual.width || expected.height !== actual.height) {
     reprova(`visual-regression: dimensões ${actual.width}x${actual.height} != baseline ${expected.width}x${expected.height}`);
