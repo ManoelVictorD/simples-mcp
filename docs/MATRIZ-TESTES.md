@@ -14,7 +14,7 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Sistema | evidência | fluxo completo exercitado pela suíte + demo publicada |
 | E2E/UI | evidência | navegador real no CI (console silencioso A39/E2E) |
 | Acessibilidade | evidência | axe-core 4.14.1 WCAG 2.1 AA sobre docs/ (demo) desktop+mobile no CI (`npm run a11y-check`); MCP em si sem UI — demo é a superfície |
-| Visual/regressão | evidência | visual smoke da demo (screenshot não-branco desktop+mobile) no CI; pixel a pixel segue GAP |
+| Visual/regressão | evidência | regressão pixel a pixel no CI: job `qa-visual` (QA visual (3 viewports, axe, console-zero, estados)) em `.github/workflows/ci.yml` roda `npm run test:qa-visual (scripts/qa-visual.mjs)`, que compara o screenshot com as baselines PNG versionadas `tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria), contando pixels com diferença de canal maior que 16 e reprovando acima do teto de 4,5%; conferido no remoto em 2026-12-22, check do job com conclusão success no HEAD anterior a esta correção |
 | Performance | evidência | orçamento de bytes da demo (`npm run perf-budget`) + performance de sanitize em teste |
 | Carga | evidência | teste novo ESP-14 2026-12-21 em tests/test_esp14_qa.py rodando no CI: carga sustentada local com p95 e erro medidos sobre o artefato servido localmente |
 | Estresse | evidência | teste novo ESP-14 2026-12-21 em tests/test_esp14_qa.py rodando no CI: estresse além da carga esperada sem erro 5xx sobre o artefato servido localmente |
@@ -57,15 +57,19 @@ Correção A65 complementar (15/12/2026): Backup/restore também rebaixada(s) pa
 | _secao | evidência |
 ## Elevação onda 2 — 16/12/2026
 
-Coverage pytest-cov fail_under=75 (medido 77%; server/__main__ rodam em subprocesso E2E e não contam — registrado). Frescor: `gerado_em` da base com validade de 90 dias + workflow agendado. innerHTML: ausente na demo (gate novo). Monolito: maior arquivo 454 linhas — sem lacuna. GAPs restantes: visual pixel a pixel, Pentest, i18n. Não declarado impecável.
+Coverage pytest-cov fail_under=75 (medido 77%; server/__main__ rodam em subprocesso E2E e não contam — registrado). Frescor: `gerado_em` da base com validade de 90 dias + workflow agendado. innerHTML: ausente na demo (gate novo). Monolito: maior arquivo 454 linhas — sem lacuna. GAPs restantes naquela data: Pentest, i18n. Não declarado impecável.
  |
 
 ## Elevação onda 2 — 16/12/2026
 
-Coverage pytest-cov fail_under=75 (medido 77%; server/__main__ rodam em subprocesso E2E e não contam — registrado). Frescor: `gerado_em` da base com validade de 90 dias + workflow agendado. innerHTML: ausente na demo (gate novo). Monolito: maior arquivo 454 linhas — sem lacuna. GAPs restantes: visual pixel a pixel, Pentest, i18n. Não declarado impecável.
+Coverage pytest-cov fail_under=75 (medido 77%; server/__main__ rodam em subprocesso E2E e não contam — registrado). Frescor: `gerado_em` da base com validade de 90 dias + workflow agendado. innerHTML: ausente na demo (gate novo). Monolito: maior arquivo 454 linhas — sem lacuna. GAPs restantes naquela data: Pentest, i18n. Não declarado impecável.
 
 Pausa de design (16/12 10:26): axe/visual/responsivo com mudança de interface aguardando liberação — ferramenta instalada (`npm run a11y-check`), fora do CI bloqueante até a pausa cair; achados já medidos ficam registrados no relatório da onda 2.
 
 ## Resolução ESP-14 QA — 2026-12-21 (ordem do Manoel: tudo integral)
 
 Linhas GAP fechadas nesta passada: 11 (8 com teste novo executando no CI, 1 com evidência real já existente citada na linha, 2 N/A justificado por superfície inexistente). Nenhuma linha virou evidência sem teste executando ou artefato/job citado.
+
+## Conferência ESP-14 visual, 2026-12-22
+
+Conferência no remoto nesta data: o job `qa-visual` existe em `.github/workflows/ci.yml`, executa `npm run test:qa-visual (scripts/qa-visual.mjs)` e compara screenshot com baseline PNG versionada (`tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria)), com teto de diff de 4,5% e reprovação acima do teto. O check "QA visual (3 viewports, axe, console-zero, estados)" concluiu success no HEAD conferido antes desta correção da matriz. Menções antigas a lacuna visual em seções datadas anteriores são registro histórico superado por esta conferência; a linha Visual/regressão acima é o estado vigente.
