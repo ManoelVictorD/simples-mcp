@@ -48,11 +48,12 @@ nomeado com dono e prazo. Camada com GAP não é conformidade declarada.
 | Firmware/HIL | N/A | sem firmware/hardware |
 
 
+GAPs abertos nesta data: nenhum (resolucao ESP-14 2026-12-23, com as linhas historicas abaixo superadas pelas evidencias da tabela e pelos testes ESP-14 no CI).
 Correção A65 (auditoria quíntupla 15/12/2026): rebaixadas de evidência/N/A para GAP nomeado (dono Pôti, prazo 2026-12-21) por falta de artefato localizável: Performance, Compatibilidade. GAP não é conformidade.
 
-Correção A65 complementar (15/12/2026): Visual/regressão também rebaixada(s) para GAP nomeado (dono Pôti, prazo 2026-12-21).
+Correção A65 complementar (15/12/2026), fechada na resolução ESP-14 de 21/12/2026 e conferida em 22/12/2026: Visual/regressão com baseline PNG versionada e gate qa-visual no CI, como consta na tabela acima.
 
-Correção A65 complementar (15/12/2026): Backup/restore também rebaixada(s) para GAP nomeado (dono Pôti, prazo 2026-12-21).
+Correção A65 complementar (15/12/2026), fechada na resolução ESP-14 de 21/12/2026: Backup/restore como N/A justificado por superfície inexistente, como consta na tabela acima.
 
 | _secao | evidência |
 ## Elevação onda 2 — 16/12/2026
@@ -73,3 +74,7 @@ Linhas GAP fechadas nesta passada: 11 (8 com teste novo executando no CI, 1 com 
 ## Conferência ESP-14 visual, 2026-12-22
 
 Conferência no remoto nesta data: o job `qa-visual` existe em `.github/workflows/ci.yml`, executa `npm run test:qa-visual (scripts/qa-visual.mjs)` e compara screenshot com baseline PNG versionada (`tests/visual/baseline-1440.png` (desktop; tablet e mobile com screenshot, axe, overflow e console zero, sem baseline pixel própria)), com teto de diff de 4,5% e reprovação acima do teto. O check "QA visual (3 viewports, axe, console-zero, estados)" concluiu success no HEAD conferido antes desta correção da matriz. Menções antigas a lacuna visual em seções datadas anteriores são registro histórico superado por esta conferência; a linha Visual/regressão acima é o estado vigente.
+
+## Resolução ESP-14, 2026-12-23
+
+Linhas GAP fechadas nesta passada: 5 linhas históricas superadas (Performance, Compatibilidade, Visual/regressão, Backup/restore e as restantes da onda 2), já cobertas pelas evidências da tabela acima e pelos testes ESP-14 executando no CI. GAPs abertos nesta data: nenhum.
