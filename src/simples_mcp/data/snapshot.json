@@ -9,7 +9,7 @@
       "categoria": "contexto",
       "titulo": "Resolução CGSN 190/2026: efeitos, em regra, a partir de 01/01/2027",
       "resumo": "As Resoluções CGSN 190 e 191/2026 adaptam o Simples Nacional e o MEI à Reforma Tributária do Consumo (LC 214/2025 e LC 227/2026), incorporando CBS e IBS ao regime. As alterações da CGSN 190 produzem efeitos, em regra, a partir de 1º de janeiro de 2027.",
-      "fonte_nome": "Receita Federal (gov.br) — CGSN atualiza regras do Simples",
+      "fonte_nome": "Receita Federal (gov.br), CGSN atualiza regras do Simples",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo",
       "fonte_data": "2026-08-12",
       "temas": [
@@ -25,7 +25,7 @@
       "categoria": "contexto",
       "titulo": "Resolução CGSN 196/2026 publicada no DOU em 24/11/2026",
       "resumo": "A Resolução CGSN 196, assinada em 16/11/2026 e publicada no Diário Oficial da União em 24/11/2026, altera as Resoluções CGSN 140/2018 e 190/2026: regra de transição do regime de caixa, Defis de 2026 e novas tabelas dos Anexos I a V com partilha de CBS e IBS a partir de 2027.",
-      "fonte_nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "fonte_nome": "Fairtax, Resolução CGSN 196/2026 e novas tabelas",
       "fonte_url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
       "fonte_data": "2026-11-24",
       "temas": [
@@ -41,7 +41,7 @@
       "categoria": "regime_caixa",
       "titulo": "Regime de caixa acaba na apuração mensal a partir de 01/01/2027",
       "resumo": "ME e EPP do Simples Nacional não podem mais escolher o regime de caixa para calcular os tributos mensais a partir de 1º de janeiro de 2027: a apuração passa a seguir o regime de competência, com a receita reconhecida no faturamento (emissão do documento fiscal).",
-      "fonte_nome": "Adec Contabilidade — fim do regime de caixa",
+      "fonte_nome": "Adec Contabilidade, fim do regime de caixa",
       "fonte_url": "https://www.adeccontabilidade.com.br/noticias/tecnicas/2026/12/01/fim-do-regime-de-caixa-no-simples-nacional-exige-atencao-dos-contadores.html",
       "fonte_data": "2026-12-01",
       "temas": [
@@ -56,8 +56,8 @@
       "id": "acerto-144c-regra",
       "categoria": "regime_caixa",
       "titulo": "Art. 144-C: tudo que não foi recebido até 31/12/2026 entra na base de dezembro",
-      "resumo": "A ME ou EPP optante pelo regime de caixa em 2026 que, em 31/12/2026, possuir valores não recebidos — inclusive parcelas ainda não vencidas — de serviços prestados ou mercadorias vendidas até essa data, deve integrá-los à base de cálculo de dezembro de 2026 (art. 144-C da Resolução CGSN 140/2018, incluído pela CGSN 196/2026). O critério é a data da operação, não a do pagamento.",
-      "fonte_nome": "PBA Contabilidade — regime de caixa: o que falta receber em 31/12/2026",
+      "resumo": "A ME ou EPP optante pelo regime de caixa em 2026 que, em 31/12/2026, possuir valores não recebidos, inclusive parcelas ainda não vencidas, de serviços prestados ou mercadorias vendidas até essa data, deve integrá-los à base de cálculo de dezembro de 2026 (art. 144-C da Resolução CGSN 140/2018, incluído pela CGSN 196/2026). O critério é a data da operação, não a do pagamento.",
+      "fonte_nome": "PBA Contabilidade, regime de caixa: o que falta receber em 31/12/2026",
       "fonte_url": "https://pbacontabilidade.com.br/regime-de-caixa-no-simples-nacional/",
       "fonte_data": "2026-12-02",
       "temas": [
@@ -73,8 +73,8 @@
       "id": "acerto-sem-dupla-inclusao",
       "categoria": "regime_caixa",
       "titulo": "Recebimento posterior não gera nova inclusão na receita (§ 1º do art. 144-C)",
-      "resumo": "O recebimento, em 2027, dos valores incluídos na base de dezembro de 2026 pela regra de transição não implica nova inclusão na receita bruta mensal: não é imposto novo, é antecipação — o valor não entra duas vezes.",
-      "fonte_nome": "PBA Contabilidade — regime de caixa: o que falta receber em 31/12/2026",
+      "resumo": "O recebimento, em 2027, dos valores incluídos na base de dezembro de 2026 pela regra de transição não implica nova inclusão na receita bruta mensal: não é imposto novo, é antecipação, o valor não entra duas vezes.",
+      "fonte_nome": "PBA Contabilidade, regime de caixa: o que falta receber em 31/12/2026",
       "fonte_url": "https://pbacontabilidade.com.br/regime-de-caixa-no-simples-nacional/",
       "fonte_data": "2026-12-02",
       "temas": [
@@ -89,8 +89,8 @@
       "id": "acerto-devolucao-ajuste",
       "categoria": "regime_caixa",
       "titulo": "Devolução ou cancelamento a partir de 2027 ajusta o período original (§ 2º)",
-      "resumo": "Devolução, cancelamento ou desfazimento, a partir de 01/01/2027, de operação cuja receita foi tributada até 31/12/2026 produz os ajustes relativos ao período de apuração original — para o saldo da transição, dezembro de 2026.",
-      "fonte_nome": "PBA Contabilidade — regime de caixa: o que falta receber em 31/12/2026",
+      "resumo": "Devolução, cancelamento ou desfazimento, a partir de 01/01/2027, de operação cuja receita foi tributada até 31/12/2026 produz os ajustes relativos ao período de apuração original, para o saldo da transição, dezembro de 2026.",
+      "fonte_nome": "PBA Contabilidade, regime de caixa: o que falta receber em 31/12/2026",
       "fonte_url": "https://pbacontabilidade.com.br/regime-de-caixa-no-simples-nacional/",
       "fonte_data": "2026-12-02",
       "temas": [
@@ -106,8 +106,8 @@
       "id": "prazo-das-dezembro-2027-01-20",
       "categoria": "prazo",
       "titulo": "PGDAS-D e DAS de dezembro/2026 vencem em 20/01/2027",
-      "resumo": "O prazo para transmitir o PGDAS-D e pagar os tributos do período de apuração de dezembro de 2026 — já incluindo o acerto do regime de caixa — é 20 de janeiro de 2027. É nessa guia que o saldo a receber de 31/12 aparece.",
-      "fonte_nome": "Allmaster — vendas não recebidas no PGDAS-D de dezembro",
+      "resumo": "O prazo para transmitir o PGDAS-D e pagar os tributos do período de apuração de dezembro de 2026, já incluindo o acerto do regime de caixa, é 20 de janeiro de 2027. É nessa guia que o saldo a receber de 31/12 aparece.",
+      "fonte_nome": "Allmaster, vendas não recebidas no PGDAS-D de dezembro",
       "fonte_url": "https://www.allmaster.com.br/noticias/tecnicas/2026/12/10/simples-vendas-faturadas-e-nao-recebidas-entram-no-pgdas-d-de-dezembro.html",
       "fonte_data": "2026-12-10",
       "temas": [
@@ -125,7 +125,7 @@
       "categoria": "prazo",
       "titulo": "Cancelar a opção pelo regime regular de CBS/IBS: até 20/12/2026",
       "resumo": "Quem optou por apurar CBS e IBS pelo regime regular (fora do DAS) para o primeiro semestre de 2027 pode cancelar a opção na janela excepcional de 03/11 a 20/12/2026 (Resolução CGSN 194/2026), voltando ao recolhimento dentro do DAS de janeiro a junho de 2027.",
-      "fonte_nome": "Orion Contábil — CBS e IBS dentro ou fora do DAS em 2027",
+      "fonte_nome": "Orion Contábil, CBS e IBS dentro ou fora do DAS em 2027",
       "fonte_url": "https://orioncontabil.com/blog/simples-nacional-reforma-dentro-ou-por-fora-do-das-2027",
       "fonte_data": "2026-12-03",
       "temas": [
@@ -142,7 +142,7 @@
       "categoria": "prazo",
       "titulo": "31/12/2026: foto do saldo a receber do regime de caixa",
       "resumo": "Em 31 de dezembro de 2026 fecha a foto que importa para quem está no regime de caixa: todo o saldo vendido/prestado e não recebido nessa data, vencido ou não, compõe a base de dezembro. Levantar os recebíveis antes da virada é o que permite reservar o caixa do DAS de 20/01/2027.",
-      "fonte_nome": "PBA Contabilidade — regime de caixa: o que falta receber em 31/12/2026",
+      "fonte_nome": "PBA Contabilidade, regime de caixa: o que falta receber em 31/12/2026",
       "fonte_url": "https://pbacontabilidade.com.br/regime-de-caixa-no-simples-nacional/",
       "fonte_data": "2026-12-02",
       "temas": [
@@ -158,7 +158,7 @@
       "categoria": "prazo",
       "titulo": "01/01/2027: novas tabelas, CBS/IBS no Simples e fim do regime de caixa",
       "resumo": "Em 1º de janeiro de 2027 entram em vigor as novas tabelas dos Anexos I a V com partilha de CBS e IBS (CGSN 196/2026, arts. 2º, 3º e 7º), a CBS e o IBS passam a integrar os tributos do Simples Nacional e a opção pelo regime de caixa deixa de existir na apuração mensal.",
-      "fonte_nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "fonte_nome": "Fairtax, Resolução CGSN 196/2026 e novas tabelas",
       "fonte_url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
       "fonte_data": "2026-11-24",
       "temas": [
@@ -175,7 +175,7 @@
       "categoria": "prazo",
       "titulo": "Primeiro DAS do MEI com valor de 2027 vence em 20/02/2027",
       "resumo": "O DAS do MEI vence no dia 20 do mês seguinte à competência: a guia de dezembro de 2026, paga em janeiro, ainda sai pelo valor de 2026; a primeira guia com o valor novo é a da competência janeiro de 2027, com vencimento em 20 de fevereiro de 2027.",
-      "fonte_nome": "Empreenda MS — DAS do MEI 2027 com salário mínimo projetado",
+      "fonte_nome": "Empreenda MS, DAS do MEI 2027 com salário mínimo projetado",
       "fonte_url": "https://empreendams.com/das-do-mei-2027-sobe-para-r-87/",
       "fonte_data": "2026-12-13",
       "temas": [
@@ -192,7 +192,7 @@
       "categoria": "prazo",
       "titulo": "Nova janela de opção pelo regime regular: 01 a 31/03/2027",
       "resumo": "Quem não optou pelo regime regular de CBS/IBS para o primeiro semestre de 2027 tem nova janela de 1º a 31 de março de 2027, com efeitos de julho a dezembro de 2027 e cancelamento possível até 31/05/2027.",
-      "fonte_nome": "Receita Federal (gov.br) — CGSN atualiza regras do Simples",
+      "fonte_nome": "Receita Federal (gov.br), CGSN atualiza regras do Simples",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo",
       "fonte_data": "2026-08-12",
       "temas": [
@@ -208,8 +208,8 @@
       "id": "prazo-defis-2027-03-31",
       "categoria": "prazo",
       "titulo": "Defis de 2026 até 31/03/2027",
-      "resumo": "A Defis referente ao ano-calendário de 2026 deve ser entregue até 31 de março de 2027, pelo módulo PGDAS-D 2018 — regra tratada já na Resolução CGSN 196/2026.",
-      "fonte_nome": "Adec Contabilidade — fim do regime de caixa",
+      "resumo": "A Defis referente ao ano-calendário de 2026 deve ser entregue até 31 de março de 2027, pelo módulo PGDAS-D 2018, regra tratada já na Resolução CGSN 196/2026.",
+      "fonte_nome": "Adec Contabilidade, fim do regime de caixa",
       "fonte_url": "https://www.adeccontabilidade.com.br/noticias/tecnicas/2026/12/01/fim-do-regime-de-caixa-no-simples-nacional-exige-atencao-dos-contadores.html",
       "fonte_data": "2026-12-01",
       "temas": [
@@ -225,7 +225,7 @@
       "categoria": "prazo",
       "titulo": "DASN-SIMEI de 2026 até 31/05/2027",
       "resumo": "A declaração anual do MEI (DASN-SIMEI) referente a 2026 deve ser entregue até 31 de maio de 2027.",
-      "fonte_nome": "Conta Comigo ES — MEI deve se preparar para 2027",
+      "fonte_nome": "Conta Comigo ES, MEI deve se preparar para 2027",
       "fonte_url": "https://www.contacomigoes.com.br/noticias-ler.php?id=15304&p=5&regiao=brasil",
       "fonte_data": "2026-11-30",
       "temas": [
@@ -240,9 +240,9 @@
     {
       "id": "opcao-simples-2027-encerrada",
       "categoria": "opcao_regime",
-      "titulo": "Opção pelo Simples para 2027 foi em setembro–outubro de 2026 (não em janeiro)",
+      "titulo": "Opção pelo Simples para 2027 foi em setembro a outubro de 2026 (não em janeiro)",
       "resumo": "Para 2027, a opção pelo Simples Nacional foi formalizada entre 01/09 e 15/10/2026 (Resolução CGSN 194/2026, que ampliou o prazo inicial de setembro), com efeitos a partir de 01/01/2027. A data de entrada mudou: não é mais janeiro.",
-      "fonte_nome": "Simtax — Resolução CGSN 194/2026: novos prazos para 2027",
+      "fonte_nome": "Simtax, Resolução CGSN 194/2026: novos prazos para 2027",
       "fonte_url": "https://simtax.com.br/simples-nacional-2027-novos-prazos/",
       "fonte_data": "2026-09-28",
       "temas": [
@@ -258,8 +258,8 @@
       "id": "opcao-regime-regular-semestre",
       "categoria": "opcao_regime",
       "titulo": "CBS/IBS dentro do DAS (padrão) ou pelo regime regular: escolha semestral",
-      "resumo": "A ME/EPP pode permanecer no Simples e recolher CBS e IBS pelo regime regular (fora do DAS, com débitos e créditos) — o chamado Simples híbrido. A opção vale por semestre: setembro para janeiro–junho, março para julho–dezembro; para o primeiro semestre de 2027 a janela excepcional fechou em 30/10/2026.",
-      "fonte_nome": "Receita Federal (gov.br) — CGSN atualiza regras do Simples",
+      "resumo": "A ME/EPP pode permanecer no Simples e recolher CBS e IBS pelo regime regular (fora do DAS, com débitos e créditos), o chamado Simples híbrido. A opção vale por semestre: setembro para janeiro a junho, março para julho a dezembro; para o primeiro semestre de 2027 a janela excepcional fechou em 30/10/2026.",
+      "fonte_nome": "Receita Federal (gov.br), CGSN atualiza regras do Simples",
       "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo",
       "fonte_data": "2026-08-12",
       "temas": [
@@ -276,7 +276,7 @@
       "categoria": "opcao_regime",
       "titulo": "IBS/CBS do regime regular não integram a receita bruta do Simples",
       "resumo": "Os valores de IBS e CBS apurados e recolhidos pelo regime regular não integram a receita bruta considerada para fins do Simples Nacional (Resolução CGSN 190/2026), assim como rendimentos de aplicações financeiras e gorjetas integralmente repassadas.",
-      "fonte_nome": "Siscontábil — IBS/CBS fora do DAS não entram na receita bruta",
+      "fonte_nome": "Siscontábil, IBS/CBS fora do DAS não entram na receita bruta",
       "fonte_url": "https://siscontabil.com.br/blog/simples-nacional-ibs-e-cbs-pagos-fora-do-das-nao-entram-na-receita-bruta",
       "fonte_data": "2026-08-12",
       "temas": [
@@ -292,7 +292,7 @@
       "categoria": "opcao_regime",
       "titulo": "Compra de empresa do Simples gera crédito de CBS/IBS limitado ao devido",
       "resumo": "Empresas no regime regular de IBS e CBS têm direito a crédito sobre aquisições de ME e EPP optantes pelo Simples, limitado ao valor efetivamente devido na operação. Operações de MEI não geram crédito ao adquirente, ressalvado o art. 169 da LC 214/2025.",
-      "fonte_nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "fonte_nome": "Fairtax, Resolução CGSN 196/2026 e novas tabelas",
       "fonte_url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
       "fonte_data": "2026-11-24",
       "temas": [
@@ -308,7 +308,7 @@
       "categoria": "das_mei",
       "titulo": "DAS do MEI: INSS de 5% do salário mínimo + parcelas fixas por atividade",
       "resumo": "O DAS do MEI é valor fixo mensal que não varia com o faturamento: contribuição previdenciária de 5% do salário mínimo (12% para o transportador autônomo de cargas), mais parcela fixa de ICMS para comércio/indústria e de ISS para serviços, conforme a atividade.",
-      "fonte_nome": "E-Auditoria — DAS MEI em lote, valores de 2026 e LC 238/2026",
+      "fonte_nome": "E-Auditoria, DAS MEI em lote, valores de 2026 e LC 238/2026",
       "fonte_url": "https://www.e-auditoria.com.br/blog/gerar-pgdas-mei-guia-completo-para-contadores/",
       "fonte_data": "2026-11-15",
       "temas": [
@@ -325,7 +325,7 @@
       "categoria": "das_mei",
       "titulo": "DAS do MEI em 2026: R$ 82,05 (comércio), R$ 86,05 (serviços), R$ 87,05 (ambos)",
       "resumo": "Em 2026, com salário mínimo de R$ 1.621,00, o INSS do MEI é R$ 81,05; somando ICMS de R$ 1,00 e/ou ISS de R$ 5,00, o DAS fica em R$ 82,05 (comércio/indústria), R$ 86,05 (serviços) ou R$ 87,05 (comércio e serviços). MEI caminhoneiro: INSS de R$ 194,52 (12%).",
-      "fonte_nome": "E-Auditoria — DAS MEI em lote, valores de 2026 e LC 238/2026",
+      "fonte_nome": "E-Auditoria, DAS MEI em lote, valores de 2026 e LC 238/2026",
       "fonte_url": "https://www.e-auditoria.com.br/blog/gerar-pgdas-mei-guia-completo-para-contadores/",
       "fonte_data": "2026-11-15",
       "temas": [
@@ -340,9 +340,9 @@
     {
       "id": "das-mei-2027-cbs-ibs",
       "categoria": "das_mei",
-      "titulo": "2027–2028: DAS do MEI ganha CBS de R$ 0,994 + IBS de R$ 0,006 (cerca de R$ 1,00)",
-      "resumo": "A partir de 01/01/2027, a tabela de parcelas fixas do MEI (Resolução CGSN 190/2026) mantém ICMS em R$ 1,00 e ISS em R$ 5,00 em 2027 e 2028 e acrescenta CBS de R$ 0,994 e IBS de R$ 0,006 — cerca de R$ 1,00 a mais por mês, além do reajuste do INSS pelo salário mínimo do ano.",
-      "fonte_nome": "Brasiarte — reforma tributária no artesanato (conferido em 25/11/2026)",
+      "titulo": "2027 a 2028: DAS do MEI ganha CBS de R$ 0,994 + IBS de R$ 0,006 (cerca de R$ 1,00)",
+      "resumo": "A partir de 01/01/2027, a tabela de parcelas fixas do MEI (Resolução CGSN 190/2026) mantém ICMS em R$ 1,00 e ISS em R$ 5,00 em 2027 e 2028 e acrescenta CBS de R$ 0,994 e IBS de R$ 0,006, cerca de R$ 1,00 a mais por mês, além do reajuste do INSS pelo salário mínimo do ano.",
+      "fonte_nome": "Brasiarte, reforma tributária no artesanato (conferido em 25/11/2026)",
       "fonte_url": "https://brasiarte.com.br/reforma-tributaria-artesanato",
       "fonte_data": "2026-11-25",
       "temas": [
@@ -360,7 +360,7 @@
       "categoria": "das_mei",
       "titulo": "MEI não destaca IBS/CBS na nota e segue com guia fixa",
       "resumo": "O MEI continua com a guia fixa mensal e não informa nem destaca IBS e CBS nos documentos que emite, em 2026 e em 2027; quem compra de MEI não ganha crédito de CBS/IBS (ressalva do art. 169 da LC 214/2025).",
-      "fonte_nome": "Brasiarte — reforma tributária no artesanato (conferido em 25/11/2026)",
+      "fonte_nome": "Brasiarte, reforma tributária no artesanato (conferido em 25/11/2026)",
       "fonte_url": "https://brasiarte.com.br/reforma-tributaria-artesanato",
       "fonte_data": "2026-11-25",
       "temas": [
@@ -376,8 +376,8 @@
       "id": "inpc-novembro-2026",
       "categoria": "das_mei",
       "titulo": "INPC de novembro de 2026: 4,89% em 12 meses (IBGE, 11/12/2026)",
-      "resumo": "O IBGE divulgou em 11/12/2026 o INPC de novembro: 4,89% acumulados em 12 meses. Com o ganho real de 2,5% (PIB de 2025 revisado), a fórmula legal aponta salário mínimo de R$ 1.743 em 2027 — valor ainda dependente do decreto presidencial no fim de dezembro.",
-      "fonte_nome": "SB Advocacia — salário mínimo 2027 e INPC de novembro",
+      "resumo": "O IBGE divulgou em 11/12/2026 o INPC de novembro: 4,89% acumulados em 12 meses. Com o ganho real de 2,5% (PIB de 2025 revisado), a fórmula legal aponta salário mínimo de R$ 1.743 em 2027, valor ainda dependente do decreto presidencial no fim de dezembro.",
+      "fonte_nome": "SB Advocacia, salário mínimo 2027 e INPC de novembro",
       "fonte_url": "https://www.sbadvocacia.com.br/salario-minimo-2027-deve-ficar-em-r-1-743-impactos-nas-empresas/",
       "fonte_data": "2026-12-11",
       "temas": [
@@ -394,7 +394,7 @@
       "categoria": "limite_mei",
       "titulo": "Teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027, R$ 140 mil a partir de 2028",
       "resumo": "A LC 238/2026 elevou o limite de receita bruta anual do MEI de R$ 81 mil (2026) para R$ 110 mil no ano-calendário de 2027 e R$ 140 mil a partir de 01/01/2028, e permitiu até dois empregados a partir de 2027.",
-      "fonte_nome": "E-Auditoria — DAS MEI em lote, valores de 2026 e LC 238/2026",
+      "fonte_nome": "E-Auditoria, DAS MEI em lote, valores de 2026 e LC 238/2026",
       "fonte_url": "https://www.e-auditoria.com.br/blog/gerar-pgdas-mei-guia-completo-para-contadores/",
       "fonte_data": "2026-11-15",
       "temas": [
@@ -411,7 +411,7 @@
       "categoria": "limite_mei",
       "titulo": "MEI pode contratar até dois empregados a partir de 2027",
       "resumo": "A partir de 01/01/2027, o MEI passa a poder ter até dois empregados registrados (antes, um), no pacote da LC 238/2026 que também elevou o teto de faturamento.",
-      "fonte_nome": "Conta Comigo ES — MEI deve se preparar para 2027",
+      "fonte_nome": "Conta Comigo ES, MEI deve se preparar para 2027",
       "fonte_url": "https://www.contacomigoes.com.br/noticias-ler.php?id=15304&p=5&regiao=brasil",
       "fonte_data": "2026-11-30",
       "temas": [
@@ -426,8 +426,8 @@
       "id": "tabelas-anexos-partilha-anos",
       "categoria": "tabelas",
       "titulo": "Anexos I a V: partilha de CBS/IBS muda por ano até 2033",
-      "resumo": "As novas tabelas dos Anexos I a V (CGSN 196/2026) trazem alíquotas nominais, valores a deduzir e partilha entre IRPJ, CSLL, CBS, CPP, IPI, ICMS, ISS e IBS. A partilha muda por ano-calendário — 2027 e 2028, 2029, 2030, 2031, 2032 e a partir de 2033, quando ICMS e ISS deixam de constar e a parcela passa ao IBS.",
-      "fonte_nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "resumo": "As novas tabelas dos Anexos I a V (CGSN 196/2026) trazem alíquotas nominais, valores a deduzir e partilha entre IRPJ, CSLL, CBS, CPP, IPI, ICMS, ISS e IBS. A partilha muda por ano-calendário, 2027 e 2028, 2029, 2030, 2031, 2032 e a partir de 2033, quando ICMS e ISS deixam de constar e a parcela passa ao IBS.",
+      "fonte_nome": "Fairtax, Resolução CGSN 196/2026 e novas tabelas",
       "fonte_url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
       "fonte_data": "2026-11-24",
       "temas": [
@@ -442,9 +442,9 @@
     {
       "id": "nfse-nt009-leiaute-102",
       "categoria": "nfse",
-      "titulo": "NFS-e nacional: NT 009 v1.02 em novas interfaces desde 07–08/12/2026",
+      "titulo": "NFS-e nacional: NT 009 v1.02 em novas interfaces desde 07 a 08/12/2026",
       "resumo": "A Nota Técnica 009 versão 1.02 (SE/CGNFS-e, 02/12/2026) atualiza o leiaute da NFS-e nacional para a Reforma Tributária: chave com série alfanumérica (53 posições), grupo de emissão por representação, campos de locação/condomínio e regras do tpOper. A implantação em produção, em novas interfaces v2, foi concluída em 08/12/2026, mantendo temporariamente os serviços no leiaute 1.01.",
-      "fonte_nome": "TOTVS — NFS-e nacional NT 009 v1.02",
+      "fonte_nome": "TOTVS, NFS-e nacional NT 009 v1.02",
       "fonte_url": "https://www.totvs.com/blog/fiscal-clientes/nfs-e-nacional-nt-009-v-1-02-atualiza-leiaute-e-regras-de-emissao/",
       "fonte_data": "2026-12-03",
       "temas": [
@@ -461,7 +461,7 @@
       "categoria": "nfse",
       "titulo": "Nota sem IBS/CBS em dezembro de 2026 não é rejeitada só por isso",
       "resumo": "A Receita Federal reafirmou em 07/12/2026 que a omissão das informações de IBS e CBS não provoca, por si só, a rejeição da NFS-e até o fim de 2026. O Ato Conjunto RFB/CGIBS 7/2026 mantém o escalonamento das obrigações, com etapas em janeiro e março de 2027, inclusive para o Simples Nacional.",
-      "fonte_nome": "Radar da Reforma Tributária — NFS-e nacional NT 009 em produção",
+      "fonte_nome": "Radar da Reforma Tributária, NFS-e nacional NT 009 em produção",
       "fonte_url": "https://radardareformatributaria.com/nfse-nacional-rejeicoes-ibs-cbs-nt009-dezembro-2026/",
       "fonte_data": "2026-12-09",
       "temas": [
@@ -478,7 +478,7 @@
       "categoria": "nfse",
       "titulo": "NT 009 cria campos do Simples na NFS-e (regime de apuração e atividade)",
       "resumo": "No leiaute da NT 009, o optante pelo Simples passa a informar o regime de apuração do IBS/CBS e o código da atividade, e surge a figura do optante pendente (opSimpNac = 4), que emite com campos próprios do Simples. Os códigos NBS, CST, cClassTrib e cIndOp devem ser conferidos em conjunto.",
-      "fonte_nome": "NFE.io — NT-009 da NFS-e nacional (atualização 05/12/2026)",
+      "fonte_nome": "NFE.io, NT-009 da NFS-e nacional (atualização 05/12/2026)",
       "fonte_url": "https://nfe.io/docs/legislacao/nt-009-nfse-nacional/",
       "fonte_data": "2026-12-05",
       "temas": [
@@ -495,7 +495,7 @@
       "categoria": "nfse",
       "titulo": "Adequar o emissor de NFS-e até 01/01/2027 (recomendação oficial)",
       "resumo": "Os endpoints atuais da Sefin Nacional e do ADN seguem aceitando o leiaute 1.01 durante a transição, sem data definida de descontinuação; o governo recomenda adequar os sistemas ao leiaute da NT 009 até 01/01/2027.",
-      "fonte_nome": "NFE.io — NT-009 da NFS-e nacional (atualização 05/12/2026)",
+      "fonte_nome": "NFE.io, NT-009 da NFS-e nacional (atualização 05/12/2026)",
       "fonte_url": "https://nfe.io/docs/legislacao/nt-009-nfse-nacional/",
       "fonte_data": "2026-12-05",
       "temas": [
@@ -511,8 +511,8 @@
       "id": "av-salario-minimo-decreto",
       "categoria": "das_mei",
       "titulo": "Salário mínimo de 2027 por decreto (valor oficial do DAS)",
-      "resumo": "A fórmula legal com o INPC de novembro aponta R$ 1.743, mas o valor oficial depende do decreto presidencial de fim de dezembro de 2026. Sem o decreto, o total do DAS do MEI de 2027 é projeção — não fato. Por isso esta base não afirma o total fechado.",
-      "fonte_nome": "SB Advocacia — salário mínimo 2027 e INPC de novembro",
+      "resumo": "A fórmula legal com o INPC de novembro aponta R$ 1.743, mas o valor oficial depende do decreto presidencial de fim de dezembro de 2026. Sem o decreto, o total do DAS do MEI de 2027 é projeção, não fato. Por isso esta base não afirma o total fechado.",
+      "fonte_nome": "SB Advocacia, salário mínimo 2027 e INPC de novembro",
       "fonte_url": "https://www.sbadvocacia.com.br/salario-minimo-2027-deve-ficar-em-r-1-743-impactos-nas-empresas/",
       "fonte_data": "2026-12-11",
       "temas": [
@@ -527,8 +527,8 @@
       "id": "av-parcelas-mei-2029-2033",
       "categoria": "das_mei",
       "titulo": "Parcelas fixas do MEI de 2029 a 2033 (valores ano a ano)",
-      "resumo": "As fontes lidas confirmam as parcelas fixas de 2027–2028 (ICMS R$ 1,00, ISS R$ 5,00, CBS R$ 0,994, IBS R$ 0,006) e que a partilha muda ano a ano até 2033, mas não trazem os valores fixos do MEI de cada ano de 2029 a 2033. Sem a tabela oficial ano a ano, esta base não afirma esses valores.",
-      "fonte_nome": "Fairtax — Resolução CGSN 196/2026 e novas tabelas",
+      "resumo": "As fontes lidas confirmam as parcelas fixas de 2027 a 2028 (ICMS R$ 1,00, ISS R$ 5,00, CBS R$ 0,994, IBS R$ 0,006) e que a partilha muda ano a ano até 2033, mas não trazem os valores fixos do MEI de cada ano de 2029 a 2033. Sem a tabela oficial ano a ano, esta base não afirma esses valores.",
+      "fonte_nome": "Fairtax, Resolução CGSN 196/2026 e novas tabelas",
       "fonte_url": "https://www.fairtax.com.br/noticias/tecnicas/2026/11/24/cgsn-altera-regras-do-simples-nacional-e-fixa-novas-tabelas-de-aliquotas-com-ibs-e-cbs-a-partir-de-2027.html",
       "fonte_data": "2026-11-24",
       "temas": [
@@ -545,7 +545,7 @@
       "categoria": "nfse",
       "titulo": "Data de desligamento dos endpoints NFS-e no leiaute 1.01",
       "resumo": "A virada definitiva da Sefin Nacional para o leiaute da NT 009 foi adiada e a data de descontinuação dos serviços no leiaute 1.01 será definida em nova Nota Técnica. Sem a data oficial, esta base não afirma quando o 1.01 sai do ar.",
-      "fonte_nome": "NFE.io — NT-009 da NFS-e nacional (atualização 05/12/2026)",
+      "fonte_nome": "NFE.io, NT-009 da NFS-e nacional (atualização 05/12/2026)",
       "fonte_url": "https://nfe.io/docs/legislacao/nt-009-nfse-nacional/",
       "fonte_data": "2026-12-05",
       "temas": [
@@ -561,7 +561,7 @@
       "categoria": "regime_caixa",
       "titulo": "Parcelamento do DAS do acerto de dezembro/2026",
       "resumo": "As fontes lidas afirmam o vencimento em 20/01/2027, mas não confirmam se o valor do acerto do art. 144-C pode ser parcelado nem em que condições. Sem confirmação oficial, esta base não afirma que há ou não há parcelamento.",
-      "fonte_nome": "Allmaster — vendas não recebidas no PGDAS-D de dezembro",
+      "fonte_nome": "Allmaster, vendas não recebidas no PGDAS-D de dezembro",
       "fonte_url": "https://www.allmaster.com.br/noticias/tecnicas/2026/12/10/simples-vendas-faturadas-e-nao-recebidas-entram-no-pgdas-d-de-dezembro.html",
       "fonte_data": "2026-12-10",
       "temas": [

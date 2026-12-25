@@ -1,7 +1,7 @@
 "use strict";
 const FERRAMENTAS = [
   ["simples_buscar_regra", "Busca regra na base, com fonte e data por item."],
-  ["simples_das_mei", "DAS do MEI por atividade e ano (2026–2033): fato, projeção rotulada e a_verificar separados."],
+  ["simples_das_mei", "DAS do MEI por atividade e ano (2026 a 2033): fato, projeção rotulada e a_verificar separados."],
   ["simples_prazos", "Calendário de marcos de dez/2026 a 2033, com contagem de dias."],
   ["simples_acerto_caixa", "Simula o acerto do art. 144-C e a reserva para o DAS de 20/01/2027."],
   ["simples_checklist", "Checklist de virada de ano por perfil (MEI, regime de caixa, regime regular, NFS-e)."],
@@ -76,7 +76,7 @@ function das() {
   const ano = Number($("ano").value);
   const parcelas = PARCELAS[ano];
   if (!parcelas) {
-    mostrarTexto("DAS do MEI em " + ano + " — a_verificar", [
+    mostrarTexto("DAS do MEI em " + ano + ", a_verificar", [
       "As parcelas fixas de " + ano + " não estão confirmadas nas fontes desta base (a partilha muda ano a ano até 2033). Nenhum total é afirmado para este ano.",
     ]);
     return;
@@ -96,7 +96,7 @@ function das() {
     const inss = Math.round(1743 * aliquota * 100) / 100;
     linhas.push("PROJEÇÃO não oficial (salário mínimo projetado de R$ 1.743, sem decreto): total de " + moeda(inss + fixas) + ". Não apresente como valor oficial.");
   } else {
-    linhas.push("O INSS de 2028 depende do salário mínimo de 2028, ainda inexistente — sem total afirmado.");
+    linhas.push("O INSS de 2028 depende do salário mínimo de 2028, ainda inexistente, sem total afirmado.");
   }
   mostrarTexto("DAS do MEI em " + ano, linhas);
 }
@@ -137,7 +137,7 @@ async function iniciar() {
     const erro = el("div", null, "estado-erro");
     erro.setAttribute("data-estado", "erro");
     erro.setAttribute("role", "alert");
-    erro.append(el("p", "Erro: não foi possível carregar a base do Simples Nacional. Nenhuma regra é afirmada sem a base — tente de novo."));
+    erro.append(el("p", "Erro: não foi possível carregar a base do Simples Nacional. Nenhuma regra é afirmada sem a base, tente de novo."));
     const botao = el("button", "Tentar carregar de novo", "botao botao-verde");
     botao.type = "button";
     botao.addEventListener("click", () => { erro.remove(); iniciar(); });
