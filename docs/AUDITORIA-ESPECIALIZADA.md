@@ -95,3 +95,8 @@ hierarquia, sobreposição, corte e overflow; axe sem violação critical ou ser
 | Auditor | Veredito | Evidência |
 |---|---|---|
 | AUD-01 Design/personalidade | PASSA | Composição própria do domínio, semelhança com o par de 1,000 para 0,275 e máxima de 0,275 (o próprio par) no conjunto, screenshots olhados nos 3 tamanhos. |
+
+
+## 2026-12-28, auditoria especializada 05:30 (axe nas 10 larguras da matriz)
+
+- Reprovação corrigida na mesma passada: AUD-04 axe serious scrollable-region-focusable em 320px: bloco de código rolável sem foco de teclado. Correção em `docs/index.html`; re-verificação por axe na largura reprovada e CI do novo HEAD registrados na evidência da auditoria do dia (goal seven-per-day-github-projects-program, hidden_files/auditoria-especializada-2026-12-28-0530/).
