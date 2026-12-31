@@ -13,3 +13,11 @@
   usuário configurar explicitamente.
 - **Direitos:** apagar os dados locais do navegador encerra o
   tratamento local; dúvidas pelo canal do SECURITY.md.
+
+## Operador e instrução do controlador: fronteira de 31/12/2026
+
+As ferramentas não têm campo para dado de contribuinte e a base é
+de regras públicas com fonte e data. Sem dado pessoal tratado, não
+há controlador nem operador, e o artigo 39 da LGPD não incide. Se
+uma ferramenta futura aceitar dado de empresa identificável, o
+registro de instrução do controlador nasce antes dessa ferramenta.

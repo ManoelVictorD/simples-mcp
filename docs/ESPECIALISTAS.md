@@ -67,3 +67,29 @@ Nenhum arquivo de código, UI ou dado foi alterado nesta passada.
 ## Veredito ESP-20 em 2026-12-23 (frente RUNBOOK-B)
 
 ESP-20 PASSA em 2026-12-23: runbook generico substituido por roteiro especifico do simples-mcp, com sintomas de DAS, prazos, regime de caixa e NFS-e, comandos reais check_frescor.py, check_data.py, update_snapshot.py e sync_demo_data.py, rollback de pacote e snapshot juntos e limiar de 1% do docs/SLO.md. Evidencia: docs/RUNBOOK.md neste commit e CI do HEAD.
+
+## Regras do Simples para agentes: passada de 31/12/2026
+
+Base `12c24b89a7678da5c55153c9818e46b360340a21`. O servidor que responde DAS, prazos e acerto para
+agente de IA foi medido prática a prática:
+
+1. ESP-08 Desktop, N/A. Nada de Electron nem BrowserWindow: o
+   produto fala MCP por stdio ou HTTP local e mostra uma página de
+   demonstração.
+2. ESP-09 IoT/embarcado, N/A. Aparelho nenhum, firmware nenhum; a
+   base de regras viaja versionada junto do código.
+3. ESP-10 Cloud/DevOps/SRE, PASSA. Sintoma para quem chama é
+   ferramenta muda ou regra vencida servida como vigente; a causa
+   interna mora na versão do snapshot e no limite por ferramenta,
+   inventariados em docs/SLO.md e sondados chamando a informação
+   da base no teste novo.
+4. ESP-11 Segurança ofensiva, N/A. Conta não existe e ferramenta
+   alguma aceita documento de contribuinte, logo enumeração de
+   contas não encontra superfície.
+5. ESP-12 Defensiva/AppSec, PASSA. Padrão PW.5.1 do SSDF adaptado
+   ao Python das ferramentas, em docs/CODIFICACAO-SEGURA.md, com
+   Ruff de família S reprovando desvio.
+6. ESP-13 Privacidade/LGPD, N/A. Regra pública com fonte e data,
+   sem dado pessoal, sem operador sob instrução de controlador.
+7. ESP-14 QA, PASSA. MC/DC de BuscaArgs: termo, categoria e limite
+   recusando um de cada vez a partir do caso aceito.
