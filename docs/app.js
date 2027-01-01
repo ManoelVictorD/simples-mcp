@@ -104,9 +104,8 @@ function prazos() {
   if (!base) return;
   mostrar(confirmados().filter((r) => r.categoria === "prazo"), "Sem prazos na base.");
 }
-const TITULOS_ABA = { busca: "Buscar regra no Simples Nacional: simples-mcp", das: "DAS do MEI: simples-mcp", prazos: "Prazos do Simples Nacional: simples-mcp" };
 function ativarAba(nome) {
-  document.title = TITULOS_ABA[nome];
+  document.title = $("aba-" + nome).textContent + ": simples-mcp";
   for (const n of ["busca", "das", "prazos"]) {
     $("aba-" + n).classList.toggle("ativa", n === nome);
     $("aba-" + n).setAttribute("aria-selected", n === nome ? "true" : "false");
