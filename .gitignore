@@ -29,3 +29,8 @@ coverage/
 
 # Caches de ferramenta (nunca versionar)
 .mypy_cache/
+
+# Ambiente local (ESP-18): segredo nunca versionado, exemplo sim.
+.env
+.env.*
+!.env.example

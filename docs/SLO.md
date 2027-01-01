@@ -22,3 +22,7 @@ interno sem sintoma, como item novo aguardando confirmação, fica
 registrado na base, sem chamado. Prova executável:
 `tests/test_esp_2026_12_31.py` chama a ferramenta e confere o
 estado declarado na resposta.
+
+## Quando chamar uma pessoa (ESP-20, 2027-01-01)
+
+Chamar alguem quando regra vencida estiver sendo servida como vigente ao agente ou a ferramenta parar de responder, com acao imediata disponivel (atualizar o snapshot, desligar a resposta velha ou reiniciar o servidor) e risco visivel de conselho fiscal errado. Item aguardando confirmacao na base e recusa isolada por limite ficam em registro e painel.

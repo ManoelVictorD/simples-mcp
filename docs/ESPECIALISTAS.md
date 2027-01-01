@@ -93,3 +93,15 @@ agente de IA foi medido prática a prática:
    sem dado pessoal, sem operador sob instrução de controlador.
 7. ESP-14 QA, PASSA. MC/DC de BuscaArgs: termo, categoria e limite
    recusando um de cada vez a partir do caso aceito.
+
+## ESP-15 a ESP-21 (2027-01-01)
+
+| Pratica | Veredito | Evidencia nesta passada |
+|---|---|---|
+| ESP-15 imagem responsiva | N/A | Explorador da base sem imagem de conteudo; icone SVG embutido e PNG apenas em baseline visual de teste. Sem superficie para srcset. |
+| ESP-16 titulo da pagina | PASSA | Aplicado: cada aba do explorador troca o titulo da pagina (buscar regra, DAS do MEI, prazos), sem termo buscado nem valor calculado no titulo. |
+| ESP-17 excecao nao ignorada | PASSA | Cinco esperas silenciosas da QA visual viraram aviso nomeado, a leitura de texto visivel registra a falha antes de devolver falso e o check-links justifica o arquivo pulado. |
+| ESP-18 ambiente documentado | PASSA | .env.example novo com ferramentas de QA, ESP14_ROOT, pasta de capturas e PYTHONPATH, sem valor real; .gitignore passou a proteger .env. |
+| ESP-19 dependency review | PASSA | Job de revisao so em pull_request, severidade alta reprovando e action por SHA completo, relidos. |
+| ESP-20 alerta acionavel | PASSA | Criterio de chamado sobre regra velha servida como vigente no docs/SLO.md. |
+| ESP-21 esquema de modelo | N/A | Servidor de regras versionadas para agentes: busca sem treino, inferencia ou biblioteca de modelo no produto; o modelo de linguagem e de quem chama, nao servido aqui. |
